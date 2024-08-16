@@ -1,1 +1,4 @@
 ![image](https://github.com/user-attachments/assets/1d84c9c2-8b7e-460c-9402-f27f0dccdc90)
+# Texte Explicatif
+
+Ce schéma UML décrit les différentes classes faisant partie de ce projet ainsi que les relations qu'elles entretiennent entre elles.Nous avons notre classe la plus importantes : interfaceGUI qui va gérer toute la partie au niveau de l'interface. Pour ce faire elle va être composée des classes GestionVaccins (DB des vaccins + update), GestionSoins ( DB soins + soins), GestionAnimaux (DB + update). Elle sera aussi composée de GestionAlertes qui elle sert a notifier quand on reçoit une alerte. Pour ce faire elle va récupérer les informations dans la table vaccin qui est gérée par la classe GestionVaccins. Enfin, la classe RapportPDF permet de faire un rapportPDF sur toutes les informations de toutes les tables ou certaines en particulier.
